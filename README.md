@@ -241,5 +241,5 @@ try {
 
 ## Pembuat
 
-Nama: [Nama Lengkap]
-NPM: [NPM]
+Nama: Muhammad Azriel Wardana
+NPM:  2410010289
